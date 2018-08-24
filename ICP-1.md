@@ -1,6 +1,8 @@
 # date:08-23-2018
 
 Name: Nikhil Shravan Krishna Sanka
+Mail: nsndc@mail.umkc.edu
+Class id: 45
 
 ## Installations done in today's class:
 
@@ -20,6 +22,3 @@ Name: Nikhil Shravan Krishna Sanka
  ![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/node.png)
 8. Creating a Creately account
  ![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/creately.png)
-
-Mail: nsndc@mail.umkc.edu
-Class id: 45
