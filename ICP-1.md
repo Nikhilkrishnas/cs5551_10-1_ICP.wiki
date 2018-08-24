@@ -6,6 +6,9 @@ Mail: nsndc@mail.umkc.edu
 
 Class id: 45
 
+Batch Number: 10-1
+
+
 ## Installations done in today's class:
 
 1. Installation of Github
