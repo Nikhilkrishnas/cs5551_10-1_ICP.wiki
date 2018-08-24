@@ -1,7 +1,9 @@
 # date:08-23-2018
 
 Name: Nikhil Shravan Krishna Sanka
+
 Mail: nsndc@mail.umkc.edu
+
 Class id: 45
 
 ## Installations done in today's class:
