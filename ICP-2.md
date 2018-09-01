@@ -58,9 +58,6 @@
 
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/textfields%2Cbutton%20and%20limiter.png)
 
-* Use CSS to provide a better consistency in the design.
-
-![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/css.png)
 
 * Include bootstrap templates such as jumbotron and container to provide an impressive outlook for the page.
 
