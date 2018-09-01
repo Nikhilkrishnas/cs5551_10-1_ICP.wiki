@@ -14,7 +14,7 @@
    **TEAM NUMBER**: 10-1
 
 ## OBJECTIVE
-   * To create a single page application using bootstrap framework such that the page contains two text fields that takes the state code and the city name and by filling out the details, it gives the weather details like temperature and weather conditions for the next five hours of that particular place. 
+   * To create a single page application using bootstrap framework such that the page contains two text fields that takes the state code and the city name as input and by filling out the details, it gives the weather details like temperature and weather conditions for the next five hours of that particular place. 
 
 ## APPROACH
 1. Create a project file in the webstorm and name it.
