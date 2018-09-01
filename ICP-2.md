@@ -68,3 +68,8 @@
 
 ## CONCLUSION
 
+* On completion of this ICP-2, we have learnt how API is useful for accessing the data effortlessly, more information regarding the usage of Angular JavaScript. We have learnt about ng-repeat for loops using a limiting factor.
+
+
+
+### My partners wiki link: 
