@@ -28,12 +28,28 @@
 * After clicking the button calorie and total weight of the food item will be displayed along with the audio of the 
   searched item.
 
-## INPUT
+## INPUT:
 * The input consists of one text field that takes the food item name.
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp3pgdesign.png)
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp3output0.png)
 
-## OUTPUT
+## OUTPUT:
 * To get the output we type the desired search term(i.e name of the food item).
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp3output1.png)
- 
+
+* After typing the name of the food item the calorie and total weight will be displayed including the audio file being 
+  played on the background.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp3output2.png)
+
+## CODE EXPLANATION:
+* We used the cdn in the source code.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp3src.png)
+* Design the page using bootstrap forms to bring a better design to the page.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp3pgdesign.png)
+* Make use of the nutritionix api by using your app key and app id to retrieve the data.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp3nutritionixapicode.png) 
+* Make use of the watson text to speech api by using your username and password.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp3txttospeechapicode.png)
+
+## CONCLUSION:
+* This ICP helps us to learn more about usage of the api's and bootstrap. Angular js is used to retrieve the desired data from the api. This helps us to create a mashup application using two different apis.
