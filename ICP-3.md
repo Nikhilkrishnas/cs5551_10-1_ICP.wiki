@@ -57,3 +57,5 @@
 
 ## CONCLUSION:
 * This ICP helps us to learn more about usage of the api's and bootstrap. Angular js is used to retrieve the desired data from the api. This helps us to create a mashup application using two different apis.
+
+My partners api: https://github.com/sumanthssv1996/cs5551_10-1_ICP/wiki/ICP3
