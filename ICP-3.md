@@ -27,4 +27,13 @@
 * The output consists of a text input field to enter the food item name.
 * After clicking the button calorie and total weight of the food item will be displayed along with the audio of the 
   searched item.
+
+## INPUT
+* The input consists of one text field that takes the food item name.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp3pgdesign.png)
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp3output0.png)
+
+## OUTPUT
+* To get the output we type the desired search term(i.e name of the food item).
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp3output1.png)
  
