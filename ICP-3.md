@@ -17,10 +17,14 @@
 * Create a new project in webstorm.
 * Create a new html file to write the code.
 * Include the api's that are required to retrieve the data in the script tag.
-* Create a unique app id and app key.
+* Create a nutritionix unique app id and app key.
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp3nutritionapi.png)
 * Create the watson text to speech api username and password.
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp3txttospeech.png)
-* Replace the app id and app key in the api.
-*  
+* Replace the nutritionix app id and app key in the api.
+* Replace the watson text to speech api username and password.
+* Make use of bootstrap forms to provide styling to the page.
+* The output consists of a text input field to enter the food item name.
+* After clicking the button calorie and total weight of the food item will be displayed along with the audio of the 
+  searched item.
  
