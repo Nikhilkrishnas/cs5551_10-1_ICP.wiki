@@ -52,6 +52,12 @@
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp4translatetext.png) 
 
 * We create a login design page. The login page should launch when we run the application. We do this by drag and drop method.
-![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/loginpagepalette.png)
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/loginpagepalette.png)## 
+
+## CONCLUSION:
+* In this ICP we have learnt more information about android studio and how to create a virtual android device emulator. We learnt about android directory structures and android programming basics.
+
+## BONUS:
+* **Difference between linear,framed,relative and constrained layouts.** 
 
 
