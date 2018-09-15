@@ -59,5 +59,14 @@
 
 ## BONUS:
 * **Difference between linear,framed,relative and constrained layouts.** 
+* Linear Layout means you can align views one by one vertically or horizontally.
+* Relative Layout means based on relation of views from its parents and other views.
+* Framed Layout means to load child one above another, like cards inside a frame, we can place one above another or anywhere inside the frame.
+* Constrained Layout is similar to a Relative Layout in that it uses relations to position and size widgets, but has additional flexibility and is easier to use in the Layout Editor.
 
+* **Differentiate implicit and explicit intent.**
+* **Explicit intents** are used when we know which component we have to call in our own application and do not want to give user free control over which component to use.
+* **Implicit intents** are used when we specify general action which can be handled by components of other apps.
 
+* **Do the android apps have main() method.**
+* Android apps does not have a main function but we can describe an activity as main activity in the manifest.xml file to have a main activity or else the application wouldn't know which activity it has to launch first.
