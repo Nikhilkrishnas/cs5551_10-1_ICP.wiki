@@ -28,7 +28,15 @@
 
 ## INPUT:
 * Enter the username and password in the login page in their respective input fields.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp4loginpage1.png)
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp4loginpage2givendetails.png)
 
+* Enter the text in English and choose the language into which you want to convert the text.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp4translatepage1.png)
+
+## OUTPUT:
+*After entering the text in English and choose the required language into which you want to convert it into. Then press the convert text button to get the output.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp4translatepage2.png)
 
 
 
