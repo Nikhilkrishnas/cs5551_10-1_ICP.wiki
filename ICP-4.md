@@ -25,6 +25,8 @@
 * Use the api's to convert the entered text into desired language.
 * We need to create key and value pairs in order to append different languages and the codes.
 * We use spinners and configure spinner adapters.
+* We create a virtual android device for testing.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp4devices.png)
 
 ## INPUT:
 * Enter the username and password in the login page in their respective input fields.
@@ -38,5 +40,15 @@
 *After entering the text in English and choose the required language into which you want to convert it into. Then press the convert text button to get the output.
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp4translatepage2.png)
 
+## CODE EXPLANATION:
+
+* To create a login page which takes the username and password as input and validates the given details.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp4checkcredentials.png)
+
+* We create a drop down box to select the language into which we want to convert the entered text using a spinner class.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp4languagelist.png) 
+
+* To translate the value api converts the text and the translated text stores in the string.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp4translatetext.png) 
 
 
