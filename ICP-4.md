@@ -51,4 +51,7 @@
 * To translate the value api converts the text and the translated text stores in the string.
 ![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp4translatetext.png) 
 
+* We create a login design page. The login page should launch when we run the application. We do this by drag and drop method.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/loginpagepalette.png)
+
 
