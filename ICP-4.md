@@ -1,4 +1,4 @@
-### ANDROID APP DEVELOPMENT USING ANDROID STUDIO
+# ANDROID APP DEVELOPMENT USING ANDROID STUDIO
 
 ## TEAM DETAILS:
 1. NAME: Nikhil Shravan Krishna Sanka
@@ -70,3 +70,9 @@
 
 * **Do the android apps have main() method.**
 * Android apps does not have a main function but we can describe an activity as main activity in the manifest.xml file to have a main activity or else the application wouldn't know which activity it has to launch first.
+
+
+Video link: https://youtu.be/4Zqj5sTQwwE 
+
+
+My partners wiki link: https://github.com/sumanthssv1996/cs5551_10-1_ICP/wiki/ICP4
