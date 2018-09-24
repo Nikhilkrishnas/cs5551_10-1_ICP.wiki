@@ -66,3 +66,5 @@ TEAM NUMBER: 10-1
 
 * My partners wiki link: https://github.com/sumanthssv1996/cs5551_10-1_ICP/wiki/ICP5/
 
+* Video url: https://youtu.be/3Tf7dP8oqd8
+
