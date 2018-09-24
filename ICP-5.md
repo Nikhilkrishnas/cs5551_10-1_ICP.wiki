@@ -49,3 +49,20 @@ TEAM NUMBER: 10-1
 ## OUTPUT:
 
 * The main page will be displayed with two buttons.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp5outputhomepage.jpg)
+
+* The camera page will have two options for using the camera and going back.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp5outputcamerapage.jpg)
+
+* Output displayed after requesting to get the location.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp5outputlocation.jpg)
+
+* The longitude and latitude are also displayed.
+![](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/blob/master/destination/icp5outputlocationlonglat.jpg)
+
+## CONCLUSION:
+
+* From this icp we learnt how to create an application that has camera and get location options by making use of the android studio. As we use virtual device to run the application, the location might differ but running the same code on an android device after allowing it to give access to the location services it will provide the exact location with the longitude and latitude.
+
+* My partners wiki link: https://github.com/sumanthssv1996/cs5551_10-1_ICP/wiki/ICP5/
+
